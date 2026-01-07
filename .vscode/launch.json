@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "BootDemo3Application",
+      "request": "launch",
+      "mainClass": "com.example.demo3.BootDemo3Application",
+      "projectName": "boot-demo3",
+      "args": ["--spring.profiles.active=dev"],
+      "env": {
+        "SPRING_PROFILES_ACTIVE": "dev"
+      }
+    }
+  ]
+}
